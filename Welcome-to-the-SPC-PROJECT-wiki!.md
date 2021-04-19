@@ -1,10 +1,10 @@
 ### Esta wiki tem o objetivo de descrever e detalhar a motivação, o escopo e as tecnologias deste projeto.
 
 <p>
-  :point_right: <a href="">Acesse a interface</a> :desktop_computer:
+  :point_right: <a href="">Acesse a interface(em progresso)</a> :desktop_computer:
   </p>
 
-## Preparação do ambiente (Frontend):
+## Preparação do ambiente (Frontend - em progresso):
 <a href="">Clique aqui </a> para ver a preparação do frontend :framed_picture:
 <p>
 <a href="">Clique aqui </a>para visualizar o código do frontend :gear:
@@ -14,8 +14,8 @@
 
 ## Mais código fonte:
 <p>
-<li> <a href="https://github.com/2021-FATEC-API-GRUPO-01/API_frontend"> App </a>
-<li> <a href="https://github.com/2021-FATEC-API-GRUPO-01/API_backend">  AP1 </a>
+<li> <a href="https://github.com/2021-FATEC-API-GRUPO-01/API_frontend"> Api frontend(em progresso) </a>
+<li> <a href="https://github.com/2021-FATEC-API-GRUPO-01/API_backend">  Api backend(em progresso) </a>
 </p>
 
 
