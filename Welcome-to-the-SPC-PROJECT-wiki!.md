@@ -14,8 +14,7 @@
 
 ## Mais código fonte:
 <p>
-<li> <a href="https://github.com/2021-FATEC-API-GRUPO-01/API_frontend"> Api frontend(em progresso) </a>
-<li> <a href="https://github.com/2021-FATEC-API-GRUPO-01/API_backend">  Api backend(em progresso) </a>
+<li> <a href="https://github.com/2021-FATEC-API-GRUPO-01/API_APP">  App </a>
 </p>
 
 
