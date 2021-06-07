@@ -1,6 +1,6 @@
 ### Esta wiki tem o objetivo de descrever e detalhar a motivação, o escopo e as tecnologias deste projeto.
 
-## código fonte:
+## código fonte aplicação:
 <p>
 <li> <a href="https://github.com/2021-FATEC-API-GRUPO-01/API_APP">  App </a>
 </p>
