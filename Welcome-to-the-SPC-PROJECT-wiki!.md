@@ -1,29 +1,8 @@
 ### Esta wiki tem o objetivo de descrever e detalhar a motivação, o escopo e as tecnologias deste projeto.
 
-<p>
-  :point_right: <a href="">Acesse a interface(em progresso)</a> :desktop_computer:
-  </p>
-
-## Preparação do ambiente (Frontend - em progresso):
-<a href="">Clique aqui </a> para ver a preparação do frontend :framed_picture:
-<p>
-<a href="">Clique aqui </a>para visualizar o código do frontend :gear:
-<p>
-
-<p> 
-
-## Mais código fonte:
+## código fonte:
 <p>
 <li> <a href="https://github.com/2021-FATEC-API-GRUPO-01/API_APP">  App </a>
-</p>
-
-
-## Requisitos do sistema: 
-<p align="left">
-  <a href="">
-  <img alt="Requisitos Funcionais" src="https://user-images.githubusercontent.com/45819790/96163363-30e22900-0ef0-11eb-81c0-3e64724a22b5.png" height="60px" style="max-width:100%;"> </a>                                                                                                                                         
-  <a href="">
-  <img alt="Requisitos Não Funcionais" src="https://user-images.githubusercontent.com/45819790/96163369-32135600-0ef0-11eb-803c-7455de830724.png" height="60px" style="max-width:100%;"> </a>                                                                                                                                         
 </p>
 
 ## Dúvidas: 
